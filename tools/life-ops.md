@@ -11,7 +11,7 @@ Prefer the life-ops tools (Cabinet, RemindMail, foodlog, milestone, Immich) over
 | `remind_save` | Schedule a reminder (`title`, `when`, optional `notes`/`tags`). |
 | `foodlog_add` | Log food with known calories (`food`, `calories`). Do not prompt interactively. |
 | `milestone_add` | Append to `milestones.md` for current year/month. |
-| `immich_search` | Search photos. Requires Cabinet `immich.api_url` + `immich.api_key`. |
+| `immich_search` | Search photos. Requires Cabinet `immich.api_url` + `keys.immich`. |
 
 ## Rules
 
